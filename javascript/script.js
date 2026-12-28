@@ -29,7 +29,7 @@ menuItems1.forEach(item => {
 
 menuItems1.forEach(item => {
     item.addEventListener("click", () => {
-        menuItems1.forEcach(li => li.classList.remove("active"));
+        menuItems1.forEach(li => li.classList.remove("active"));
         item.classList.add("active");
     });
 });
@@ -47,7 +47,7 @@ menuItems2.forEach(item => {
 
 menuItems2.forEach(item => {
     item.addEventListener("click", () => {
-        menuItems2.forEcach(li => li.classList.remove("active"));
+        menuItems2.forEach(li => li.classList.remove("active"));
         item.classList.add("active");
     });
 });
@@ -65,7 +65,7 @@ menuItems3.forEach(item => {
 
 menuItems3.forEach(item => {
     item.addEventListener("click", () => {
-        menuItems3.forEcach(li => li.classList.remove("active"));
+        menuItems3.forEach(li => li.classList.remove("active"));
         item.classList.add("active");
     });
 });
